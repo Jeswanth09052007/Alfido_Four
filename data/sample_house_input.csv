@@ -1,0 +1,2 @@
+bedrooms,bathrooms,sqft_living,sqft_lot,floors,waterfront,view,condition,sqft_above,sqft_basement,yr_built,yr_renovated,city,statezip,sale_year,sale_month,log_sqft_living,log_sqft_lot,log_sqft_above,log_sqft_basement,sqft_per_bedroom,sqft_per_bathroom,was_renovated,house_age,room_score
+3.0,1.5,1340,7912,1.5,0,0,3,1340,0,1955,2005,Shoreline,WA 98133,2014,5,7.201170883281678,8.976262255609193,7.201170883281678,0.0,446.6666666666667,893.3333333333334,1,59,6.0
